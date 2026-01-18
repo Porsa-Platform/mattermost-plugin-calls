@@ -115,11 +115,13 @@ module.exports = {
         rules: [
             {
                 test: /\.(js|jsx|ts|tsx)$/,
-                exclude: /node_modules\/(?!(mattermost-webapp)\/).*/,
+                // Transpile embedded mattermost-webapp copy and @babel/runtime; skip other node_modules (Windows-friendly match).
+                exclude: /node_modules[\\/](?!(mattermost-webapp|@babel[\\/]runtime)[\\/]).*/,
                 use: {
                     loader: 'babel-loader',
                     options: {
                         cacheDirectory: true,
+                        sourceType: 'unambiguous',
 
                         // Babel configuration is in babel.config.js because jest requires it to be there.
                     },

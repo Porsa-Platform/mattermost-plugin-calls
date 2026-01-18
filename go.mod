@@ -2,6 +2,8 @@ module github.com/mattermost/mattermost-plugin-calls
 
 go 1.23.6
 
+replace github.com/mattermost/rtcd => ../rtcd
+
 require (
 	github.com/pion/rtcp v1.2.15 // indirect
 	github.com/prometheus/client_golang v1.16.0

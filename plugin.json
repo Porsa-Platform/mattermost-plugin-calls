@@ -11,7 +11,8 @@
       "linux-amd64": "server/dist/plugin-linux-amd64",
       "linux-arm64": "server/dist/plugin-linux-arm64",
       "freebsd-amd64": "server/dist/plugin-freebsd-amd64",
-      "openbsd-amd64": "server/dist/plugin-openbsd-amd64"
+      "openbsd-amd64": "server/dist/plugin-openbsd-amd64",
+      "windows-amd64": "server/dist/plugin-windows-amd64.exe"
     }
   },
   "webapp": {

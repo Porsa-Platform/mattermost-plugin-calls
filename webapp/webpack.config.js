@@ -68,7 +68,8 @@ module.exports = {
         rules: [
             {
                 test: /\.(js|jsx|ts|tsx)$/,
-                exclude: /node_modules\/(?!(mattermost-webapp)\/).*/,
+                // Transpile our embedded mattermost-webapp copy and @babel/runtime; exclude other node_modules (Windows-friendly path match).
+                exclude: /node_modules[\\/](?!(mattermost-webapp|@babel[\\/]runtime)[\\/]).*/,
                 use: {
                     loader: 'babel-loader',
                     options: {
